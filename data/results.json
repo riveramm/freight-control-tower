@@ -1,0 +1,626 @@
+{
+ "kpi_snapshot": [
+  {
+   "freight_value_in_motion": 711837.0,
+   "active_loads": 20,
+   "in_transit": 10,
+   "otd_pct_7d": 89.5,
+   "delivered_7d": 86
+  }
+ ],
+ "weekly_otd": [
+  {
+   "week_start": "2026-08-10",
+   "delivered": 81,
+   "otd_pct": 93.8
+  },
+  {
+   "week_start": "2026-08-17",
+   "delivered": 93,
+   "otd_pct": 91.4
+  },
+  {
+   "week_start": "2026-08-24",
+   "delivered": 76,
+   "otd_pct": 94.7
+  },
+  {
+   "week_start": "2026-08-31",
+   "delivered": 89,
+   "otd_pct": 92.1
+  },
+  {
+   "week_start": "2026-09-07",
+   "delivered": 86,
+   "otd_pct": 93.0
+  },
+  {
+   "week_start": "2026-09-14",
+   "delivered": 96,
+   "otd_pct": 93.8
+  },
+  {
+   "week_start": "2026-09-21",
+   "delivered": 91,
+   "otd_pct": 91.2
+  },
+  {
+   "week_start": "2026-09-28",
+   "delivered": 82,
+   "otd_pct": 67.1
+  },
+  {
+   "week_start": "2026-10-05",
+   "delivered": 87,
+   "otd_pct": 93.1
+  },
+  {
+   "week_start": "2026-10-12",
+   "delivered": 89,
+   "otd_pct": 88.8
+  },
+  {
+   "week_start": "2026-10-19",
+   "delivered": 90,
+   "otd_pct": 93.3
+  },
+  {
+   "week_start": "2026-10-26",
+   "delivered": 90,
+   "otd_pct": 88.9
+  }
+ ],
+ "carrier_scorecard": [
+  {
+   "carrier_name": "FTL Carrier 3",
+   "mode": "FTL",
+   "loads": 264,
+   "otd_pct": 95.1,
+   "tender_accept_pct": 93.0,
+   "avg_late_hrs": 6.0,
+   "cost_per_mile": 2.58
+  },
+  {
+   "carrier_name": "Intermodal Carrier 1",
+   "mode": "IMDL",
+   "loads": 43,
+   "otd_pct": 90.7,
+   "tender_accept_pct": 95.6,
+   "avg_late_hrs": 9.3,
+   "cost_per_mile": 1.86
+  },
+  {
+   "carrier_name": "FTL Carrier 2",
+   "mode": "FTL",
+   "loads": 265,
+   "otd_pct": 90.2,
+   "tender_accept_pct": 78.9,
+   "avg_late_hrs": 7.8,
+   "cost_per_mile": 2.33
+  },
+  {
+   "carrier_name": "FTL Carrier 1",
+   "mode": "FTL",
+   "loads": 219,
+   "otd_pct": 87.7,
+   "tender_accept_pct": 94.8,
+   "avg_late_hrs": 7.6,
+   "cost_per_mile": 2.47
+  },
+  {
+   "carrier_name": "LTL Carrier 1",
+   "mode": "LTL",
+   "loads": 112,
+   "otd_pct": 87.5,
+   "tender_accept_pct": 91.1,
+   "avg_late_hrs": 8.3,
+   "cost_per_mile": 1.25
+  },
+  {
+   "carrier_name": "FTL Carrier 4",
+   "mode": "FTL",
+   "loads": 223,
+   "otd_pct": 87.4,
+   "tender_accept_pct": 75.6,
+   "avg_late_hrs": 7.6,
+   "cost_per_mile": 2.22
+  }
+ ],
+ "worst_lanes": [
+  {
+   "lane": "Charlotte, NC -> Orlando DC",
+   "miles": 525,
+   "loads": 31,
+   "otd_pct": 77.4
+  },
+  {
+   "lane": "Dallas, TX -> Orlando DC",
+   "miles": 1110,
+   "loads": 22,
+   "otd_pct": 81.8
+  },
+  {
+   "lane": "Miami, FL -> Tampa DC",
+   "miles": 280,
+   "loads": 51,
+   "otd_pct": 82.4
+  },
+  {
+   "lane": "Atlanta, GA -> Lakeland DC",
+   "miles": 470,
+   "loads": 66,
+   "otd_pct": 83.3
+  },
+  {
+   "lane": "Miami, FL -> Orlando DC",
+   "miles": 235,
+   "loads": 39,
+   "otd_pct": 84.6
+  }
+ ],
+ "detention_by_dc": [
+  {
+   "dc_name": "Orlando DC",
+   "loads_with_detention": 20,
+   "avg_wait_min": 217.0,
+   "detention_cost": 2435.0
+  },
+  {
+   "dc_name": "Jacksonville DC",
+   "loads_with_detention": 15,
+   "avg_wait_min": 244.0,
+   "detention_cost": 2326.0
+  },
+  {
+   "dc_name": "Lakeland DC",
+   "loads_with_detention": 20,
+   "avg_wait_min": 212.0,
+   "detention_cost": 2305.0
+  },
+  {
+   "dc_name": "Tampa DC",
+   "loads_with_detention": 16,
+   "avg_wait_min": 216.0,
+   "detention_cost": 1923.0
+  }
+ ],
+ "inventory_risk": [
+  {
+   "dc_name": "Lakeland DC",
+   "sku": "45-0950",
+   "description": "Flashlight 2pk",
+   "on_hand_units": 610,
+   "avg_daily_demand": 240,
+   "days_of_cover": 2.5,
+   "days_to_inbound": 6
+  },
+  {
+   "dc_name": "Tampa DC",
+   "sku": "60-0420",
+   "description": "Batteries AA 24pk",
+   "on_hand_units": 420,
+   "avg_daily_demand": 165,
+   "days_of_cover": 2.5,
+   "days_to_inbound": 4
+  },
+  {
+   "dc_name": "Orlando DC",
+   "sku": "10-4471",
+   "description": "Bottled water 24pk",
+   "on_hand_units": 1050,
+   "avg_daily_demand": 350,
+   "days_of_cover": 3.0,
+   "days_to_inbound": 5
+  },
+  {
+   "dc_name": "Jacksonville DC",
+   "sku": "52-1188",
+   "description": "Pet food 30lb",
+   "on_hand_units": 690,
+   "avg_daily_demand": 230,
+   "days_of_cover": 3.0,
+   "days_to_inbound": 7
+  }
+ ],
+ "open_exceptions": [
+  {
+   "exception_type": "Tender rejected",
+   "open_count": 4,
+   "value_at_risk": 117043.0
+  },
+  {
+   "exception_type": "Stock-out risk",
+   "open_count": 4,
+   "value_at_risk": 42557.0
+  },
+  {
+   "exception_type": "Running late",
+   "open_count": 3,
+   "value_at_risk": 100894.0
+  }
+ ],
+ "risk_queue": [
+  {
+   "risk": "Running late",
+   "ref": "LD47125",
+   "where_at": "Savannah, GA -> Orlando DC",
+   "detail": "+3.4h vs plan",
+   "value_at_risk": 50937.0,
+   "score": 100
+  },
+  {
+   "risk": "Tender rejected",
+   "ref": "LD47125",
+   "where_at": "Savannah, GA -> Orlando DC",
+   "detail": "1 rejection(s), now with FTL Carrier 2",
+   "value_at_risk": 50937.0,
+   "score": 100
+  },
+  {
+   "risk": "Tender rejected",
+   "ref": "LD47140",
+   "where_at": "Savannah, GA -> Lakeland DC",
+   "detail": "1 rejection(s), now with LTL Carrier 1",
+   "value_at_risk": 40344.0,
+   "score": 79
+  },
+  {
+   "risk": "Running late",
+   "ref": "LD47136",
+   "where_at": "Memphis, TN -> Jacksonville DC",
+   "detail": "+8.8h vs plan",
+   "value_at_risk": 28500.0,
+   "score": 56
+  },
+  {
+   "risk": "Stock-out risk",
+   "ref": "52-1188 Pet food 30lb",
+   "where_at": "Jacksonville DC",
+   "detail": "3.0 days cover, inbound in 7 days",
+   "value_at_risk": 25760.0,
+   "score": 51
+  },
+  {
+   "risk": "Running late",
+   "ref": "LD47132",
+   "where_at": "Charlotte, NC -> Orlando DC",
+   "detail": "+6.8h vs plan",
+   "value_at_risk": 21457.0,
+   "score": 42
+  },
+  {
+   "risk": "Tender rejected",
+   "ref": "LD47139",
+   "where_at": "Miami, FL -> Orlando DC",
+   "detail": "1 rejection(s), now with FTL Carrier 4",
+   "value_at_risk": 16135.0,
+   "score": 32
+  },
+  {
+   "risk": "Stock-out risk",
+   "ref": "45-0950 Flashlight 2pk",
+   "where_at": "Lakeland DC",
+   "detail": "2.5 days cover, inbound in 6 days",
+   "value_at_risk": 10375.0,
+   "score": 20
+  },
+  {
+   "risk": "Tender rejected",
+   "ref": "LD47145",
+   "where_at": "Miami, FL -> Jacksonville DC",
+   "detail": "1 rejection(s), now with FTL Carrier 4",
+   "value_at_risk": 9627.0,
+   "score": 19
+  },
+  {
+   "risk": "Stock-out risk",
+   "ref": "60-0420 Batteries AA 24pk",
+   "where_at": "Tampa DC",
+   "detail": "2.5 days cover, inbound in 4 days",
+   "value_at_risk": 3552.0,
+   "score": 7
+  },
+  {
+   "risk": "Stock-out risk",
+   "ref": "10-4471 Bottled water 24pk",
+   "where_at": "Orlando DC",
+   "detail": "3.0 days cover, inbound in 5 days",
+   "value_at_risk": 2870.0,
+   "score": 6
+  }
+ ],
+ "weather_impact": [
+  {
+   "period": "Normal",
+   "loads": 598,
+   "otd_pct": 92.6
+  },
+  {
+   "period": "Storm week",
+   "loads": 54,
+   "otd_pct": 51.9
+  }
+ ],
+ "recent_events": [
+  {
+   "event_ts": "2026-11-05 18:00",
+   "event_type": "Picked up",
+   "detail": "Miami, FL",
+   "load_id": "LD47134",
+   "lane": "Miami, FL -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 17:54",
+   "event_type": "ETA updated",
+   "detail": "+3.4h vs plan",
+   "load_id": "LD47125",
+   "lane": "Savannah, GA -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 17:32",
+   "event_type": "ETA updated",
+   "detail": "+8.8h vs plan",
+   "load_id": "LD47136",
+   "lane": "Memphis, TN -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 17:30",
+   "event_type": "ETA updated",
+   "detail": "+6.8h vs plan",
+   "load_id": "LD47132",
+   "lane": "Charlotte, NC -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 17:20",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 4",
+   "load_id": "LD47141",
+   "lane": "Miami, FL -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 16:38",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47131",
+   "lane": "Savannah, GA -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 15:42",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47126",
+   "lane": "Atlanta, GA -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 14:24",
+   "event_type": "Detention started",
+   "detail": "Dock wait 226 min",
+   "load_id": "LD47135",
+   "lane": "Charlotte, NC -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 14:24",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47135",
+   "lane": "Charlotte, NC -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 14:19",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47122",
+   "lane": "Miami, FL -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 14:15",
+   "event_type": "Picked up",
+   "detail": "Charlotte, NC",
+   "load_id": "LD47124",
+   "lane": "Charlotte, NC -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 13:30",
+   "event_type": "Picked up",
+   "detail": "Laredo, TX",
+   "load_id": "LD47130",
+   "lane": "Laredo, TX -> Tampa DC"
+  },
+  {
+   "event_ts": "2026-11-05 12:54",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47129",
+   "lane": "Savannah, GA -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 12:15",
+   "event_type": "Picked up",
+   "detail": "Dallas, TX",
+   "load_id": "LD47123",
+   "lane": "Dallas, TX -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 11:44",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47112",
+   "lane": "Dallas, TX -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 11:15",
+   "event_type": "Picked up",
+   "detail": "Savannah, GA",
+   "load_id": "LD47133",
+   "lane": "Savannah, GA -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 10:58",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47121",
+   "lane": "Laredo, TX -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 10:45",
+   "event_type": "Tender accepted",
+   "detail": "LTL Carrier 1",
+   "load_id": "LD47140",
+   "lane": "Savannah, GA -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 10:30",
+   "event_type": "Tender rejected",
+   "detail": "Previous carrier declined",
+   "load_id": "LD47140",
+   "lane": "Savannah, GA -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 10:30",
+   "event_type": "Picked up",
+   "detail": "Savannah, GA",
+   "load_id": "LD47125",
+   "lane": "Savannah, GA -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 09:50",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 1",
+   "load_id": "LD47142",
+   "lane": "Atlanta, GA -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 09:45",
+   "event_type": "Picked up",
+   "detail": "Memphis, TN",
+   "load_id": "LD47128",
+   "lane": "Memphis, TN -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 09:30",
+   "event_type": "Picked up",
+   "detail": "Charlotte, NC",
+   "load_id": "LD47132",
+   "lane": "Charlotte, NC -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 09:20",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 1",
+   "load_id": "LD47144",
+   "lane": "Savannah, GA -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 08:15",
+   "event_type": "Picked up",
+   "detail": "Miami, FL",
+   "load_id": "LD47122",
+   "lane": "Miami, FL -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 08:05",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 3",
+   "load_id": "LD47143",
+   "lane": "Charlotte, NC -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 08:00",
+   "event_type": "Picked up",
+   "detail": "Memphis, TN",
+   "load_id": "LD47136",
+   "lane": "Memphis, TN -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 07:30",
+   "event_type": "Picked up",
+   "detail": "Savannah, GA",
+   "load_id": "LD47129",
+   "lane": "Savannah, GA -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 07:05",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 4",
+   "load_id": "LD47134",
+   "lane": "Miami, FL -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 07:00",
+   "event_type": "Picked up",
+   "detail": "Atlanta, GA",
+   "load_id": "LD47126",
+   "lane": "Atlanta, GA -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 06:30",
+   "event_type": "Picked up",
+   "detail": "Laredo, TX",
+   "load_id": "LD47127",
+   "lane": "Laredo, TX -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 06:15",
+   "event_type": "Picked up",
+   "detail": "Savannah, GA",
+   "load_id": "LD47131",
+   "lane": "Savannah, GA -> Orlando DC"
+  },
+  {
+   "event_ts": "2026-11-05 05:30",
+   "event_type": "Picked up",
+   "detail": "Charlotte, NC",
+   "load_id": "LD47135",
+   "lane": "Charlotte, NC -> Jacksonville DC"
+  },
+  {
+   "event_ts": "2026-11-05 03:18",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47120",
+   "lane": "Savannah, GA -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 02:35",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 2",
+   "load_id": "LD47130",
+   "lane": "Laredo, TX -> Tampa DC"
+  },
+  {
+   "event_ts": "2026-11-05 02:20",
+   "event_type": "Tender accepted",
+   "detail": "FTL Carrier 1",
+   "load_id": "LD47137",
+   "lane": "Dallas, TX -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 02:18",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47117",
+   "lane": "Charlotte, NC -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 01:00",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47114",
+   "lane": "Atlanta, GA -> Tampa DC"
+  },
+  {
+   "event_ts": "2026-11-05 00:41",
+   "event_type": "Detention started",
+   "detail": "Dock wait 277 min",
+   "load_id": "LD47113",
+   "lane": "Miami, FL -> Lakeland DC"
+  },
+  {
+   "event_ts": "2026-11-05 00:41",
+   "event_type": "Delivered",
+   "detail": "On time",
+   "load_id": "LD47113",
+   "lane": "Miami, FL -> Lakeland DC"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+// Freight Control Tower: Power BI measures
+// Model: Loads[lane_id] -> Lanes[lane_id], Loads[carrier_id] -> Carriers[carrier_id],
+//        Lanes[dest_dc_id] -> DCs[dc_id], Inventory[dc_id] -> DCs[dc_id], Inventory[sku] -> SKUs[sku]
+// Add a calculated column first, so every measure uses the same on-time rule (60 minutes of grace):
+//   Loads[On Time] = IF(NOT ISBLANK(Loads[actual_delivery_ts]),
+//                       IF(Loads[actual_delivery_ts] <= Loads[planned_delivery_ts] + TIME(1,0,0), 1, 0))
+
+Delivered Loads = CALCULATE(COUNTROWS(Loads), Loads[status] = "Delivered")
+
+On-Time % = DIVIDE(CALCULATE(SUM(Loads[On Time]), Loads[status] = "Delivered"), [Delivered Loads])
+
+Active Loads = CALCULATE(COUNTROWS(Loads), Loads[status] IN {"Scheduled", "In Transit"})
+
+Freight Value in Motion = CALCULATE(SUM(Loads[freight_value]), Loads[status] IN {"Scheduled", "In Transit"})
+
+Tender Acceptance % =
+    DIVIDE([Delivered Loads],
+           [Delivered Loads] + CALCULATE(SUM(Loads[tender_rejections]), Loads[status] = "Delivered"))
+
+Cost per Mile =
+    DIVIDE(CALCULATE(SUM(Loads[linehaul_cost]), Loads[status] = "Delivered"),
+           CALCULATE(SUMX(Loads, RELATED(Lanes[miles])), Loads[status] = "Delivered"))
+
+Detention Cost = SUM(Loads[detention_cost])
+
+Days of Cover = DIVIDE(SUM(Inventory[on_hand_units]), SUM(Inventory[avg_daily_demand]))

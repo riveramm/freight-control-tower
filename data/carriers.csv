@@ -1,0 +1,7 @@
+carrier_id,carrier_name,mode,contract_rate_per_mile
+C01,FTL Carrier 1,FTL,2.45
+C02,FTL Carrier 2,FTL,2.3
+C03,FTL Carrier 3,FTL,2.55
+C04,FTL Carrier 4,FTL,2.2
+C05,LTL Carrier 1,LTL,3.1
+C06,Intermodal Carrier 1,IMDL,1.85
