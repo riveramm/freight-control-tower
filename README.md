@@ -2,6 +2,8 @@
 
 **Sample data, learning project.** All carriers, loads and figures are simulated, and carrier names are sample labels.
 
+![Weekly on-time delivery](reports/weekly_on_time.png)
+
 ## The question
 Across four Florida distribution centers, which loads, lanes and carriers need attention right now, and what is driving late deliveries, detention and stock-outs?
 
@@ -44,11 +46,14 @@ Ten named SQL queries in `sql/02_kpi_queries.sql`, using CTEs, joins, subqueries
 
 A load that's both running late and was re-tendered appears in the risk queue once for each problem.
 
+![Carrier scorecard](reports/carrier_scorecard.png)
+
 ## Run it
 ```bash
 pip install -r requirements.txt
 python scripts/generate_data.py
 python scripts/run_queries.py
+python scripts/make_charts.py   # redraws the charts
 pytest
 ```
 
